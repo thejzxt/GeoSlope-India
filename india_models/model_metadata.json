@@ -1,0 +1,25 @@
+{
+    "numeric_features": [
+        "elevation",
+        "slope",
+        "mean_annual_rainfall",
+        "clay_pct",
+        "sand_pct",
+        "silt_pct",
+        "bulk_density_kg_dm3",
+        "organic_carbon_g_kg",
+        "soil_ph_actual",
+        "distance_to_river_km",
+        "distance_to_mapped_road_km",
+        "aspect_sin",
+        "aspect_cos"
+    ],
+    "categorical_features": [
+        "landcover_class"
+    ],
+    "target": "class",
+    "class_1": "GSI landslide inventory location",
+    "class_0": "Background sample, not verified absence",
+    "spatial_block_size_m": 50000,
+    "random_state": 42
+}

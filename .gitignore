@@ -1,0 +1,64 @@
+# Python virtual environments
+.venv/
+.venv312/
+.venv-*/
+venv/
+env/
+ENV/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE, OS, and local agent files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.agents/
+.claude/
+
+# Environment variables, API keys, and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Logs and temporary outputs
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# Large input GeoTIFF rasters (excluded due to GitHub file size constraints;
+# see README.md for details and Git LFS / external hosting instructions)
+GeoSlope_India_Predictor_Stack_1km.tif
+India_River_Distance_1km.tif
+
+# Large intermediate datasets and raw archives
+*.parquet
+*.zip
+*.tar.gz
+
+# Legacy prototype backup files (kept locally, excluded from GeoSlope India repo)
+app_italy_backup.py
+landslide_models/
